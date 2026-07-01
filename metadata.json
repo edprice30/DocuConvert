@@ -1,0 +1,6 @@
+{
+  "name": "PDF & Image Tools SaaS",
+  "description": "A premium SaaS platform offering standard PDF and image manipulation tools (Merge, Split, Compress, Image-to-PDF, PDF-to-Image, Word-to-PDF, PDF-to-Word, and Format Conversion) with user authorization, usage limits, subscription billing simulation, and an admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
